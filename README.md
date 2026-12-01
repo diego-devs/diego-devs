@@ -2,13 +2,13 @@
 
 **Software Developer · C# / .NET · Enterprise Software · Agentic Development** · Mexico City 🇲🇽
 
-I build and modernize **enterprise software for large companies** with experience in energy, financial services and lending, mostly on the Microsoft stack: C#, .NET, .NET Framework, ASP.NET, SQL Server and Azure DevOps. I like large, long-lived codebases: understanding why they work the way they do, then moving them forward safely. I also design **agentic AI workflows** that help teams ship faster without lowering the bar.
+I build and modernize **enterprise software for large companies** with experience in energy, financial services and lending, mostly on the Microsoft stack: C#, .NET, .NET Framework, ASP.NET, SQL Server and Azure DevOps. Designing **agentic AI workflows**.
 
-Self-taught, curious, and a former music producer & audio engineer 🎧. That's where I learned to care about the details. Open to remote, exciting projects.
+Self-taught, curious. Open to remote, exciting projects.
 
 ---
 
-## 💡 What I Bring
+## 💡
 
 - **Enterprise .NET development:** backend features, APIs and technical design in large production codebases
 - **Legacy modernization:** experience in moving Visual Basic and .NET Framework code to modern C# / .NET powered by AI workflows. 
